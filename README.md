@@ -1,6 +1,6 @@
 # Hi there, I'm Yash 👋
 
-🎓 TE IT Engineering Student  
+🎓 BE IT Engineering Student  
 💻 MERN Stack Developer  
 🧠 DSA Enthusiast  
 
@@ -31,7 +31,7 @@
 ---
 
 ## 📫 Connect With Me
-- LinkedIn: (add later)
+- LinkedIn: |  yashkarmarkar32@gmail.com linkedin.com/in/yash-karmarkar-0b42aa341/
 - Email: (add later)
 
 ---
